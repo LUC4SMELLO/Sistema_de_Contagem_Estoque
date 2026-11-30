@@ -10,4 +10,4 @@ def relatorio_datas():
 
     produtos = buscar_produtos_com_data_curta()
 
-    return render_template("relatorio_datas.html", produtos=produtos)
+    return render_template("relatorio_datas/relatorio_datas.html", produtos=produtos)
