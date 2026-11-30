@@ -1,7 +1,8 @@
 bebidas = [
     {"codigo": "", "nome": ""},
     {"codigo": "120121", "nome": "CO2 GAS-DIOXIDO DE CARBONO 9KG"},
-    {"codigo": "120120", "nome": "TANQUE GAS CO2 6KG"},
+    {"codigo": "120122", "nome": "CO2 GAS-DIOXIDO DE CARBONO 7KG"},
+    {"codigo": "120120", "nome": "CO2 GAS-DIOXIDO DE CARBONO 6KG"},
     {"codigo": "55202", "nome": "BAG COCA 10L"},
     {"codigo": "56103", "nome": "BAG GUARANA 5L"},
     {"codigo": "55729", "nome": "BAG SPRITE 5L"},
@@ -1572,5 +1573,13 @@ venda_diaria = [
         "codigo": "183831",
         "descricao": "GARRAFA LS ULTRA LISA 1L",
         "venda_diaria": 20
-    }
+    },
+    {   "codigo": "119185",
+        "descricao": "DV ABACAXI & TANGERINA 1L",
+        "venda_diaria": 1
+    },
+    {   "codigo": "119184",
+        "descricao": "DV MANGA & MORANGO 1L",
+        "venda_diaria": 1
+    },
 ]
