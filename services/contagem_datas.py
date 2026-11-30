@@ -148,7 +148,7 @@ def buscar_produtos_com_data_curta():
             f"""
             SELECT codigo_produto, data_validade, quantidade, MAX(data_contagem)
             FROM {TABELA_CONTAGENS_DATAS}
-            WHERE codigo_produto <> ''
+            WHERE codigo_produto <> ""
             GROUP BY codigo_produto
             ORDER BY data_validade ASC
             LIMIT 20
@@ -161,7 +161,9 @@ def buscar_produtos_com_data_curta():
 
 
         mapa_bebidas = {item["codigo"]: item["nome"] for item in bebidas if item["codigo"]}
-        mapa_venda_diaria = {item["codigo"]: item["venda_diaria"] for item in venda_diaria if item["codigo"]}
+        mapa_venda_diaria = {item["codigo"]: item["venda_diaria"] or 0 for item in venda_diaria if item["codigo"]}
+        mapa_venda_diaria = {item["codigo"]: item["venda_diaria"] or 0 for item in venda_diaria if item["codigo"]}
+
         for item in dicionario:
             item["descricao"] = mapa_bebidas.get(item["codigo_produto"])
             item["dias_vencimento"] = contar_dias_ate(item["data_validade"])
@@ -171,8 +173,8 @@ def buscar_produtos_com_data_curta():
 
         return dicionario
 
-    except Exception:
-        return []
+    except Exception as erro:
+        raise erro
 
     finally:
         if conexao:
