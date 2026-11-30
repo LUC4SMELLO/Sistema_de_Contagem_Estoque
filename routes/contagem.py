@@ -244,7 +244,7 @@ def salvar_contagem_datas():
             "nome": produtos_dict.get(codigo),
             "data_fabricacao": data_fabricacao,
             "data_validade": data_validade,
-            "quantidade": quantidade
+            "quantidade": quantidade or 0
         })
 
     resultado, mensagem, erro = salvar_arquivo_contagem_datas(contagens, usuario_id)
