@@ -34,7 +34,7 @@
                 <tbody>
                     {% if dados_trocas %}
                     {% for dado in dados_trocas %}
-                    <tr>
+                    <tr data-unidades="{{ dado.unidades_caixa or 1 }}">
                         <td><input type="checkbox"></td>
                         <td>{{ dado.ids }}</td>
                         <td>{{ dado.codigo_produto }}</td>
@@ -70,7 +70,7 @@
 
         // 2. Monta o cabeçalho (opcional - remova se não quiser os títulos das colunas)
         // Ignoramos a primeira coluna (checkbox) e a última (botão concluir)
-        dadosCopiados += "Código Produto\tDescrição\tQuantidade\n";
+        // dadosCopiados += "SKU\tDescrição\tUnidades\n";
 
         let linhasSelecionadas = 0;
 
@@ -90,9 +90,15 @@
                 const quantidade = colunas[4].innerText.trim();
                 // const situacao = colunas[5].innerText.trim();
 
+                // Pega a quantidade de unidades por caixa salva no <tr>
+                const unidadesPorCaixa = parseFloat(linha.dataset.unidades) || 1;
+                
+                // Multiplica caixas pelas unidades
+                const quantidadeUnitaria = quantidade * unidadesPorCaixa;
+
                 // O caractere '\t' representa o TAB (avança uma coluna no Excel)
                 // O caractere '\n' pula para a próxima linha
-                dadosCopiados += `${codigo}\t${descricao}\t${quantidade}\n`;
+                dadosCopiados += `${codigo}\t\t\t${descricao}\t${quantidadeUnitaria}\n`;
             }
         });
 

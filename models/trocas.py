@@ -142,12 +142,14 @@ class Trocas():
         colunas = [coluna[0] for coluna in cursor.description]
         relatorio_completo = [dict(zip(colunas, linha)) for linha in resultado]
 
-        bebidas_indexada = {bebida["codigo"]: bebida["nome"] for bebida in bebidas}
+        bebidas_indexada_nome = {bebida["codigo"]: bebida["nome"] for bebida in bebidas}
+        bebidas_indexada_unidades_caixa = {bebida["codigo"]: bebida["unidades_caixa"] for bebida in bebidas}
 
 
         for relatorio in relatorio_completo:
-            relatorio["descricao"] = bebidas_indexada.get(relatorio["codigo_produto"])
+            relatorio["descricao"] = bebidas_indexada_nome.get(relatorio["codigo_produto"])
             relatorio["situacao"] = "Pendente" if relatorio["situacao"] == 0 else "Concluído"
+            relatorio["unidades_caixa"] = bebidas_indexada_unidades_caixa.get(relatorio["codigo_produto"])
 
         return relatorio_completo
 
