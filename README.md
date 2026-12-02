@@ -2,7 +2,9 @@
 
 Este software foi desenvolvido para ajudar a ter o controle das operações de uma empresa de forma mais simples, centralizada e eficaz. <br>
 
-## **Funcionalidades Principais:**
+## **Funcionalidades Principais**
+
+### Contagem
 
 * **`Contagem Bebidas`**: Permite o usuário contar o estoque de bebidas e enviar a quantidade contada por meio de um arquivo csv.
 
@@ -12,11 +14,24 @@ Este software foi desenvolvido para ajudar a ter o controle das operações de u
 
 * **`Contagem Datas`**: Possibilita o usuário contar o todas as datas de todos os pallets do estoque, e depois enviar um arquivo csv com a contagem.
 
-* **`Relatório Entrada`**: Permite que o usuário preencha um relatório das carretas que chegam no depósito, com base no arquivo xml da nota fiscal.
+### Relatório Entrada
 
-* **`Visualizar Relatório Entrada`**: Possibilita que o usuário visualize os relatórios de entrada já preenchidos e enviados.
+* **`Preencher Relatório`**: Permite que o usuário preencha um relatório das carretas que chegam no depósito, com base no arquivo xml da nota fiscal.
 
-* **`Relatório Datas`**: Permite que o usuário visualize os 20 produtos com data curta e suas quantidades.
+* **`Visualizar Relatório`**: Possibilita que o usuário visualize os relatórios de entrada já preenchidos e enviados.
+
+### Relatório de Datas
+
+* **`Visualizar Relatório:`**: Permite que o usuário visualize os 20 produtos com data curta e suas quantidades.
+
+
+### Trocas
+
+* **`Adicionar`**: Permite o usuário adicionar uma troca.
+
+* **`Excluir`**: Posibilita que o usuário exclua uma troca previamente já adicionada.
+
+* **`Visualizar`**: Permite que o usuário veja as trocas disponíveis. Ele pode copiar essas trocas para uma planilha, diretamente do site, ou marcar como concluído.
 
 
 ## **Estrutura do Arquivo CSV**
@@ -91,6 +106,9 @@ Este software foi desenvolvido para ajudar a ter o controle das operações de u
 │   ├── tabela_contagens_datas.py
 │   ├── tabela_contagens_temporarias.py
 │   ├── tabela_contagens.py
+│   ├── tabela_relatorios_entradas_temporarios.py
+│   ├── tabela_relatorios_entradas.py
+│   ├── tabela_trocas.py
 │   ├── tabela_usuarios.py
 |
 ├── models/
@@ -98,39 +116,29 @@ Este software foi desenvolvido para ajudar a ter o controle das operações de u
 |   ├── contagem_temporaria.py
 |   ├── contagens_datas_temporaria.py
 |   ├── contagens_datas.py
-|   ├── contagens.py
+|   ├── contagens.
+│   ├── relatorios_entradas_temporarios.py
+│   ├── relatorios_entradas.py
+│   ├── trocas.py
 |   ├── usuarios.py   
 |
 ├── routes/
 |   ├── __init__.py
 |   ├── cadastro.py
-|   ├── carregar_contagem_temporaria.py
-|   ├── carregar_relatorio_entrada_temporarios.py
-|   ├── contagem_datas.py
-|   ├── contagem_doces.py
-|   ├── contagem_estoque.py
-|   ├── contagem_geladeira.py
+|   ├── contagem.py
 |   ├── homepage.py
 |   ├── login.py
 |   ├── relatorio_datas.py
 |   ├── relatorio_entrada.py
-|   ├── salvar_contagem_datas_temporaria.py
-|   ├── salvar_contagem_datas.py
-|   ├── salvar_contagem_doces.py
-|   ├── salvar_contagem_geladeira.py
-|   ├── salvar_contagem_temporaria.py
-|   ├── salvar_contagem.py
-|   ├── salvar_relatorio_entrada_temporarios.py
 |   ├── selecionar_contagem.py
-|   ├── visualizar_relatorio_entrada.py
 |
 ├── scripts/
 |   ├── __init__.py
 |   ├── gerador_pdf.py
 |   ├── ler_arquivo_xml.py
+|   ├── salvar_arquivo_contagem_bebidas.py
 |   ├── salvar_arquivo_contagem_datas.py
 |   ├── salvar_arquivo_contagem_doces.py
-|   ├── salvar_arquivo_contagem_estoque.py
 |   ├── salvar_arquivo_contagem_geladeiras.py
 |   ├── salvar_relatorio_entrada.py
 |
@@ -141,18 +149,32 @@ Este software foi desenvolvido para ajudar a ter o controle das operações de u
 │   
 ├── static/
 |   ├── css/
+|   |   ├── contagem/
+|   |   |   ├── contagem_bebidas.css
+|   |   |   ├── contagem_datas.css
+|   |   |   ├── contagem_doces.css
+|   |   |   ├── contagem_geladeira.css
+|   |   |   ├── selecionar_contagem.css
+|   |   |
+|   |   ├── relatorio_datas/
+|   |   |   ├── relatorio_datas.css
+|   |   |
+|   |   ├── relatorio_entrada/
+|   |   |   ├── preencher_relatorio_entrada.css
+|   |   |   ├── relatorio_entrada.css
+|   |   |   ├── visualizar_relatorio_entrada.css
+|   |   |
+|   |   ├── troca/
+|   |   |   ├── adicionar_troca.css
+|   |   |   ├── excluir_troca.css
+|   |   |   ├── troca.css
+|   |   |   ├── visualizar_trocas.css
+|   |   |
 |   |   ├── cadastro.css
-|   |   ├── contagem_datas.css
-|   |   ├── contagem_doces.css
-|   |   ├── contagem_estoque.css
-|   |   ├── contagem_geladeira.css
 |   |   ├── homepage.css
 |   |   ├── login.css
-|   |   ├── relatorio_datas.css
-|   |   ├── relatorio_entrada.css
 |   |   ├── salvar_contagem.css
 |   |   ├── selecionar_contagem.css
-|   |   ├── visualizar_relatorio_entrada.css
 |   |
 |   ├── images/
 |   |   ├── cabeçalho.png
@@ -161,18 +183,33 @@ Este software foi desenvolvido para ajudar a ter o controle das operações de u
 |   |   ├── logout_icon.png
 |
 ├── templates/
+|   ├── contagem/
+|   |   ├── contagem_bebidas.html
+|   |   ├── contagem_datas.html
+|   |   ├── contagem_doces.html
+|   |   ├── contagem_geladeiras.html
+|   |   ├── selecionar_contagem.html
+|   |
+|   ├── relatorio_datas/
+|   |   ├── relatorio_datas.html
+|   |
+|   ├── relatorio_entrada/
+|   |   ├── preencher_relatorio_entrada.html
+|   |   ├── relatorio_entrada.html
+|   |   ├── visualizar_relatorio_entrada.html
+|   |
+|   ├── troca/
+|   |   ├── adicionar_troca.html
+|   |   ├── excluir_troca.html
+|   |   ├── troca.html
+|   |   ├── visualizar_trocas.html
+|   |
 |   ├── cadastro.html
-|   ├── contagem_datas.html
-|   ├── contagem_doces.html
-|   ├── contagem_estoque.html
-|   ├── contagem_geladeiras.html
 |   ├── homepage.html
 |   ├── login.html
-|   ├── relatorio_entrada.html
 |   ├── salvar_contagem.html
 |   ├── selecionar_contagem.html
-|   ├── visualizar_relatorio_entrada.html
-|
+|   |
 │   ├── validadores/
 |   │   ├── __init__.py
 |   │   ├── validar_cadastro.py
@@ -181,6 +218,7 @@ Este software foi desenvolvido para ajudar a ter o controle das operações de u
 ├── .gitignore
 ├── app.py
 ├── README.md
+├── requeriments.txt
 
 ```
 
