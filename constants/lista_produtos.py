@@ -82,6 +82,7 @@ bebidas = [
     {"codigo": "56742", "nome": "COCA ZERO 350ML C/6"},
     {"codigo": "56876", "nome": "FANTA UVA ZERO 350ML"},
     {"codigo": "56292", "nome": "TONICA SEM ACUCAR 350ML"},
+    {"codigo": "56887", "nome": "COCA ZERO CAFEINA"},
     {"codigo": "56051", "nome": "COCA COLA 310ML MAINLINE"},
     {"codigo": "55247", "nome": "SPRITE ZERO 350ML"},
     {"codigo": "8533", "nome": "COCA COLA 350ML C/12"},
@@ -198,17 +199,17 @@ bebidas = [
     {"codigo": "118768", "nome": "MATTE LEAO PESSEGO 1.5L"},
     {"codigo": "118765", "nome": "MATTE LEAO LIMAO 1.5L"},
     {"codigo": "56273", "nome": "SPRITE 2L"},
-    {"codigo": "55818", "nome": "COCA ZERO 2L"},
-    {"codigo": "55793", "nome": "GUARAPAN 2L"},
+    {"codigo": "55818", "nome": "COCA ZERO 2L C/08UN"},
+    {"codigo": "55793", "nome": "GUARAPAN 2L C/08UN"},
     {"codigo": "56476", "nome": "COCA COLA 3L"},
     {"codigo": "5341", "nome": "FANTA LARANJA 3L"},
-    {"codigo": "55817", "nome": "FANTA LARANJA 2L"},
-    {"codigo": "56199", "nome": "SPRITE ZERO 2L"},
-    {"codigo": "55819", "nome": "FANTA UVA 2L"},
-    {"codigo": "56100", "nome": "FANTA GUARANA 2L"},
-    {"codigo": "56758", "nome": "FANTA MARACUJA 2L"},
-    {"codigo": "55823", "nome": "FANTA LARANJA ZERO 2L"},
-    {"codigo": "56600", "nome": "COCA COLA 2L"},
+    {"codigo": "55817", "nome": "FANTA LARANJA 2L C/08UN"},
+    {"codigo": "56199", "nome": "SPRITE ZERO 2L C/08UN"},
+    {"codigo": "55819", "nome": "FANTA UVA 2L C/08UN"},
+    {"codigo": "56100", "nome": "FANTA GUARANA 2L C/08UN"},
+    {"codigo": "56758", "nome": "FANTA MARACUJA 2L C/08UN"},
+    {"codigo": "55823", "nome": "FANTA LARANJA ZERO 2L C/08UN"},
+    {"codigo": "56600", "nome": "COCA COLA 2L C/08UN"},
     {"codigo": "56606", "nome": "COCA + SPRITE 2L"},
     {"codigo": "56604", "nome": "COCA + FANTA LARANJA 2L"},
     {"codigo": "56602", "nome": "COCA + FANTA GUARANA 2L"},
@@ -226,6 +227,20 @@ bebidas = [
     {"codigo": "56016", "nome": "COCA ZERO KS 290ML"},
     {"codigo": "55834", "nome": "FANTA LARANJA KS 290ML"},
     {"codigo": "55860", "nome": "SPRITE KS 290ML"},
+    {"codigo": "", "nome": ""},
+    {"codigo": "55477", "nome": "KUAT 2L C/06UN"},
+    {"codigo": "56271", "nome": "SPRITE 2L C/06UN"},
+    {"codigo": "55569", "nome": "COCA ZERO 2L C/06UN"},
+    {"codigo": "56424", "nome": "COCA COLA 2L C/06UN"},
+    {"codigo": "55459", "nome": "FANTA LARANJA 2L C/06UN"},
+    {"codigo": "55460", "nome": "FANTA UVA 2L C/06UN"},
+    {"codigo": "56071", "nome": "FANTA GUARANA 2L C/06UN"},
+    {"codigo": "55732", "nome": "SPRITE ZERO 2L C/06UN"},
+    {"codigo": "55227", "nome": "FANTA LARANJA ZERO 2L C/06UN"},
+    {"codigo": "56828", "nome": "COCA COLA KS 290ML"},
+    {"codigo": "56835", "nome": "COCA ZERO KS 290ML"},
+    {"codigo": "56837", "nome": "SPRITE KS 290ML"},
+    {"codigo": "56836", "nome": "FANTA LARANJA KS 290ML"},
 ]
 
 doces = [
@@ -1581,5 +1596,57 @@ venda_diaria = [
     {   "codigo": "119184",
         "descricao": "DV MANGA & MORANGO 1L",
         "venda_diaria": 1
+    },
+    {   "codigo": "55477",
+        "descricao": "KUAT 2L C/06UN",
+        "venda_diaria": 33
+    },
+    {   "codigo": "56271",
+        "descricao": "SPRITE 2L C/06UN",
+        "venda_diaria": 46
+    },
+    {   "codigo": "55569",
+        "descricao": "COCA ZERO 2L C/06UN",
+        "venda_diaria": 139
+    },
+    {   "codigo": "56424",
+        "descricao": "COCA COLA 2L C/06UN",
+        "venda_diaria": 300
+    },
+    {   "codigo": "55459",
+        "descricao": "FANTA LARANJA 2L C/06UN",
+        "venda_diaria": 51
+    },
+    {   "codigo": "55460",
+        "descricao": "FANTA UVA 2L C/06UN",
+        "venda_diaria": 42
+    },
+    {   "codigo": "56071",
+        "descricao": "FANTA GUARANA 2L C/06UN",
+        "venda_diaria": 20
+    },
+    {   "codigo": "55732",
+        "descricao": "SPRITE ZERO 2L C/06UN",
+        "venda_diaria": 40
+    },
+    {   "codigo": "55227",
+        "descricao": "FANTA LARANJA ZERO 2L C/06UN",
+        "venda_diaria": 10
+    },
+    {   "codigo": "56828",
+        "descricao": "COCA COLA KS 290ML",
+        "venda_diaria": 25
+    },
+    {   "codigo": "56835",
+        "descricao": "COCA ZERO KS 290ML",
+        "venda_diaria": 25
+    },
+    {   "codigo": "56837",
+        "descricao": "SPRITE KS 290ML",
+        "venda_diaria": 10
+    },
+    {   "codigo": "56836",
+        "descricao": "FANTA LARANJA KS 290ML",
+        "venda_diaria": 10
     },
 ]
