@@ -11,7 +11,7 @@ def criar_tabela_trocas():
     cursor.execute(
         f"""
         CREATE TABLE IF NOT EXISTS {TABELA_TROCAS} (
-        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        id INTEGER PRIMARY KEY,
         data TEXT,
         usuario_id VARCHAR(50),
         codigo_produto VARCHAR(10),
