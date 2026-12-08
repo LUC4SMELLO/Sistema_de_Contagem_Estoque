@@ -1,11 +1,10 @@
-# **Contagem Estoque**
+# **Sistema de Controle**
 
-Este software foi desenvolvido para ajudar a ter o controle das operações de uma empresa de forma mais simples, centralizada e eficaz. <br>
+Este software foi desenvolvido para ajudar a ter o controle das operações de uma empresa de forma mais simples, centralizada e eficaz.
 
 ## **Funcionalidades Principais**
 
 ### Contagem
-
 * **`Contagem Bebidas`**: Permite o usuário contar o estoque de bebidas e enviar a quantidade contada por meio de um arquivo csv.
 
 * **`Contagem Doces`**: Também permite o usuário contar o estoque de doces e enviar a quantidade contada por um arquivo csv.
@@ -14,19 +13,17 @@ Este software foi desenvolvido para ajudar a ter o controle das operações de u
 
 * **`Contagem Datas`**: Possibilita o usuário contar o todas as datas de todos os pallets do estoque, e depois enviar um arquivo csv com a contagem.
 
-### Relatório Entrada
 
+### Relatório Entrada
 * **`Preencher Relatório`**: Permite que o usuário preencha um relatório das carretas que chegam no depósito, com base no arquivo xml da nota fiscal.
 
 * **`Visualizar Relatório`**: Possibilita que o usuário visualize os relatórios de entrada já preenchidos e enviados.
 
+
 ### Relatório de Datas
-
-* **`Visualizar Relatório:`**: Permite que o usuário visualize os 20 produtos com data curta e suas quantidades.
-
+* **`Visualizar Relatório`**: Permite que o usuário visualize os 20 produtos com data curta e suas quantidades.
 
 ### Trocas
-
 * **`Adicionar`**: Permite o usuário adicionar uma troca.
 
 * **`Excluir`**: Posibilita que o usuário exclua uma troca previamente já adicionada.
@@ -37,51 +34,49 @@ Este software foi desenvolvido para ajudar a ter o controle das operações de u
 ## **Estrutura do Arquivo CSV**
 
 ### Contagem Estoque
-* `codigo` - Armazena o Código do Produto.
-* `nome` - Armazena o Nome do Produto.
-* `quantidade` - Contém a quantidade contada pelo usuário.
+* **`codigo`**: Armazena o Código do Produto.
+* **`nome`**: Armazena o Nome do Produto.
+* **`quantidade`**: Contém a quantidade contada pelo usuário.
 
 ### Contagem Doces
-* `codigo` - Armazena o Código do Produto.
-* `nome` - Armazena o Nome do Produto.
-* `quantidade` - Contém a quantidade contada pelo usuário.
+* **`codigo`**: Armazena o Código do Produto.
+* **`nome`**: Armazena o Nome do Produto.
+* **`quantidade`**: Contém a quantidade contada pelo usuário.
 
 ### Contagem Geladeiras
-* `codigo` - Contém o código do equipamento.
-* `quantidade`  - Nesse caso só 1 (um equipamento por código).
+* **`codigo`**: Contém o código do equipamento.
+* **`quantidade`**: Nesse caso só 1 (um equipamento por código).
 
 ### Contagem Datas
-* `id` - Armazena o id do pallet.
-* `rua` - A rua em que o pallet está.
-* `bloco` - O bloco em que o pallet está.
-* `coluna` - A coluna do pallet.
-* `nivel` - O nível em que se encontra o pallet.
-* `codigo_produto` - O código do produto que está armazenado no pallet.
-* `nome` - O nome do produto.
-* `data_fabricacao` - A data de fabricação.
-* `data_validade` - A data da validade.
+* **`id`**: Armazena o id do pallet.
+* **`rua`**: A rua em que o pallet está.
+* **`bloco`**: O bloco em que o pallet está.
+* **`coluna`**: A coluna do pallet.
+* **`nivel`**: O nível em que se encontra o pallet.
+* **`codigo_produto`**: O código do produto que está armazenado no pallet.
+* **`nome`**: O nome do produto.
+* **`data_fabricacao`**: A data de fabricação.
+* **`data_validade`**: A data da validade.
 
 
 ## **Tecnologias Utilizadas**
 
-- **Python 3.11.4+**
-- **HTML5 e CSS3**
-- **Sqlite3 3.45.3+**
+- **`Python 3.11.4+`**
+- **`HTML5 e CSS3`**
+- **`SQLite3 3.45.3+`**
 
 ## **Framework Utilizado**
 
-- **Flask**
+- **`Flask`**
 
 ## **Banco de Dados**
 
-- **`app.db`** - É o banco de dados principal, contém todas as tabelas.
+- **`app.db`**: É o banco de dados principal, contém todas as tabelas.
 
-<br>
 
 ## **Estrutura do Projeto**
 
 ```
-
 |
 ├── archives/
 |   ├── exports/
@@ -219,16 +214,15 @@ Este software foi desenvolvido para ajudar a ter o controle das operações de u
 ├── app.py
 ├── README.md
 ├── requeriments.txt
-
 ```
 
 ## **Como Executar**
 
 
 1. Execute o `app.py`.
-   ```bash
-   python app.py
-   ```
+```bash
+python app.py
+```
 
 ## **Autoria**
 - Lucas Pereira Silva Mello
